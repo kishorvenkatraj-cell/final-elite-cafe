@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <nav>
+        <h1 style="text-align: center;">"Where Every Sip Feels Extraordinary." ☕</h1>
+        <ul>
+            <a href="index.html">HOME</a>
+            <a href="index.html">MENU</a>
+            <a href="index.html">CONTACT</a>
+            <a href="index.html">INFO</a>
+        </ul>
+    </nav>
+    <nav></nav>
+    <h1 style="text-decoration: underline;">COFFEE VARITIES:</h1>
+    <div class="container">
+        <section class="box">
+            <img src="images (1).jpg" class="image">
+            <h1>AMERICANO</h1>
+            <p>Rich espresso blended with hot water for a smooth, bold, and balanced coffee experience.</p>
+            <h2>PRICE:40$</h2><button class="buy" onclick="addtocart('AMERICANO',40)">BUYNOW</button>
+        </section>
+        <section class="box">
+            <img src="images (2).jpg" class="image">
+            <h1>ESPRESSO</h1>
+            <p>A bold espresso topped with a small amount of steamed milk for a creamy finish.</p>
+            <h2>PRICE:60$</h2><button class="buy" onclick="addtocart('ESPRESSO',60)">BUYNOW</button>
+
+        </section>
+        <section class="box">
+            <img src="images (3).jpg" class="image">
+            <h1>MACCHIATO</h1>
+            <p>A perfect blend of espresso, steamed milk, and velvety milk foam with a smooth, rich taste.</p>
+            <h2>PRICE:80$</h2><button class="buy" onclick="addtocart('MACCHIATO',80)">BUYNOW</button>
+        </section>
+        <section class="box">
+            <img src="images.jpg" class="image">
+            <h1>LATTE</h1>
+            <p>A creamy espresso drink made with steamed milk and a light layer of foam for a mellow flavor.</p>
+            <h2>PRICE:100$</h2><button class="buy" onclick="addtocart('LATTE',100)">BUYNOW</button>
+        </section>
+    </div>
+    <section id="cart">
+        <h1> 🛒 CART</h1>
+        <h3>TOTAL COST:$ <span id="total">0</span></h3>
+        <button onclick="checkout()" class="check">CHECKOUT</button>
+
+    </section>
+
+    <script src="style.js"></script>
+</body>
+
+</html>

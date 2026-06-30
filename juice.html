@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <h1 style="text-align: center; color: rgb(216, 31, 62);">"Freshly Squeezed. Naturally Refreshing." 🍹</h1>
+        <ul>
+            <a href="index.html">HOME</a>
+            <a href="index.html">MENU</a>
+            <a href="index.html">CONTACT</a>
+            <a href="index.html">INFO</a>
+        </ul>
+    </nav>
+    <nav></nav>
+    <h1 style="text-decoration: underline;">JUICE VARITIES:</h1>
+    <div class="container">
+        <section class="box">
+            <img src="download (1).jpg" class="image">
+            <h1>STRAWBERRY JUICE</h1>
+            <p>Fresh, sweet strawberries blended into a refreshing, fruity drink bursting with natural flavor..</p>
+            <h2>PRICE:10$</h2><button class="buy" onclick="addtocart('STRAWBERRY JUICE',10)">BUYNOW</button>
+        </section>
+        <section class="box">
+            <img src="download (2).jpg" class="image">
+            <h1>ORANGE JUICE</h1>
+            <p>Freshly squeezed oranges delivering a tangy, citrusy taste packed with natural vitamin C..</p>
+            <h2>PRICE:10$</h2><button class="buy" onclick="addtocart('ORANGE JUICE',10)">BUYNOW</button>
+        </section>
+        <section class="box">
+            <img src="download (3).jpg" class="image">
+            <h1>BEETROOT JUICE</h1>
+            <p>A wholesome blend of fresh beetroot, naturally sweet and rich in nutrients for a refreshing boost..</p>
+            <h2>PRICE:10$</h2><button class="buy" onclick="addtocart('BEETROOT JUICE',10)">BUYNOW</button>
+        </section>
+        <section class="box">
+            <img src="download.jpg" class="image">
+            <h1>LEMOIDE JUICE</h1>
+            <p>A creamy Lemoide juice with fresh flavor and taste..</p>
+            <h2>PRICE:10$</h2><button class="buy" onclick="addtocart('LEMOIDE JUICE',10)">BUYNOW</button>
+        </section>
+    </div>
+    <section id="cart">
+        <h1> 🛒 CART</h1>
+        <h3>TOTAL COST:$ <span id="total">0</span></h3>
+        <button onclick="checkout()" class="check">CHECKOUT</button>
+
+    </section>
+
+
+    <script src="style.js"></script>
+</body>
+
+</html>

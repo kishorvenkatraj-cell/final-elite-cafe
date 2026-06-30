@@ -1,0 +1,152 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.image {
+    border-radius: 100%;
+    height: 200px;
+    margin-top: 50px;
+    border-color: white;
+
+}
+
+nav {
+    height: 150px;
+    background-color: #D6B06A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+}
+
+nav a {
+    font-family: cursive;
+    color: #1b1b1a;
+    margin: 20px;
+    font-family: "Cinzel", serif;
+    font-size: x-large;
+
+}
+
+
+nav ul {
+    display: flex;
+    margin-left: 57%;
+    padding-top: 160px;
+    padding-right: 60px;
+}
+
+.box:hover {
+    cursor: pointer;
+    transform: scale(0.9);
+}
+
+.box {
+    height: 335px;
+    border-width: 4px;
+    border-color: black;
+    color: white;
+    display: inline-block;
+    border-style: solid;
+    border-radius: 15px;
+    margin-top: 20px;
+    position: relative;
+    background-image: url("juice.png");
+    background-size: cover;
+    transition: transform 0.5s ease;
+}
+
+.box h1 {
+    font-family: "Cinzel", serif;
+    color: white;
+}
+
+body {
+    background-color: #eca51893;
+}
+
+nav h1 {
+    font-size: 370%;
+    font-family: "Cedarville Cursive", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+nav ul :hover {
+    cursor: pointer;
+    color: #f3f3e9;
+}
+
+.buy {
+    border-width: 1px;
+    border-radius: 8px;
+    background-color: red;
+    color: white;
+    margin-left: 80%;
+    padding: 15px;
+    position: relative;
+    top: -95px;
+    border-style: none;
+    transition: transform 0.8s ease;
+
+
+}
+
+.buy:hover {
+    cursor: pointer;
+    color: gold;
+    transform: scale(1.2);
+}
+
+#cart {
+    background-color: #1b1b1a;
+    color: #D6B06A;
+    text-align: center;
+    text-decoration: overline;
+    padding: 10px;
+}
+
+.check {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #1b1b1a;
+    color: white;
+    border-color: #f3f3e9;
+    border: 6px groove gray;
+    transition: 0.8s;
+}
+
+.check:hover {
+    cursor: pointer;
+    transform: rotate3d(1, 1, 0, 25deg);
+}
+
+.check:hover:active {
+    background-color: blue;
+}
+
+@media (max-width:768px) {
+    nav ul {
+        position: relative;
+        top: -95px;
+        left: -155px;
+    }
+
+    .box {
+        height: 400px;
+    }
+
+    .buy {
+        position: relative;
+        top: -25px;
+        left: -35px;
+
+    }
+}
